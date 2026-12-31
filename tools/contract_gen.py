@@ -183,7 +183,7 @@ ul{{margin:2pt 0;padding-right:22pt;list-style:circle}}
 <p>שנערך ונחתם ביום {F("date", 80)}</p>
 <p><b>בין:</b></p>
 <p><b>עידן הנדסת מעליות ושירותים 2016 בע"מ, ח.פ: 515497998</b></p>
-<p>מרח' החרושת 8 קרית ביאליק ת.ד 9184</p>
+<p>מרח' המסגר 25, חיפה</p>
 <p>טל. 04-8750205 &nbsp;פקס. 04-6890223 &nbsp;מייל: info@idanlifts.co.il, info2@idanlifts.co.il</p>
 <p><b><u>(להלן: "החברה")</u></b></p>
 <p style="margin-top:8pt"><b>לבין:</b> {E(cfg["client"])}</p>
@@ -206,6 +206,6 @@ open(sys.argv[3], 'w', encoding='utf-8').write(doc)
 # Header/footer for every page
 hdr = f'<div style="width:100%;padding:0 20mm;box-sizing:border-box;-webkit-print-color-adjust:exact"><img src="data:image/png;base64,{logo}" style="height:15mm;display:block"></div>'
 ftr = ('<div style="width:100%;padding:0 20mm;box-sizing:border-box;font-family:\'Liberation Sans\',Arial;font-size:6.6pt;color:#444;direction:rtl;-webkit-print-color-adjust:exact">'
-       '<div style="border-top:1.2pt solid #5b9bd5;padding-top:3pt;display:flex;justify-content:space-between;white-space:nowrap"><span>רח\' הנס מולר 14 ק. ביאליק ת.ד 9184 &nbsp;|&nbsp; טל. 04-8750205 &nbsp;|&nbsp; פקס. 04-6890223 &nbsp;|&nbsp; info@idanlifts.co.il &nbsp;|&nbsp; info2@idanlifts.co.il &nbsp;|&nbsp; www.idanlifts.co.il</span>'
+       '<div style="border-top:1.2pt solid #5b9bd5;padding-top:3pt;display:flex;justify-content:space-between;white-space:nowrap"><span>רח\' המסגר 25, חיפה &nbsp;|&nbsp; טל. 04-8750205 &nbsp;|&nbsp; פקס. 04-6890223 &nbsp;|&nbsp; info@idanlifts.co.il &nbsp;|&nbsp; info2@idanlifts.co.il &nbsp;|&nbsp; www.idanlifts.co.il</span>'
        '<span style="white-space:nowrap"><span class="pageNumber"></span>/<span class="totalPages"></span></span></div></div>')
 json.dump({'header': hdr, 'footer': ftr, 'sizes': SIZES}, open(sys.argv[3] + '.hf.json', 'w', encoding='utf-8'), ensure_ascii=False)
