@@ -26,6 +26,8 @@ html_part=re.sub(r'<footer>.*?</footer>','<footer>עידן הנדסת מעליו
 for a,b in c.get('replace',[]): rep(a,b)
 for k in ('TITLE','HEADER','H1','ADDR','PHONE'): html_part=html_part.replace('{{'+k+'}}',c.get(k.lower(),''))
 pages=['data:image/jpeg;base64,'+base64.b64encode(open(f,'rb').read()).decode() for f in sorted(glob.glob(imgdir+'/p-*.jpg'),key=lambda s:int(re.search(r'p-(\d+)',s).group(1)))]
+assert html_part.count('(9 עמודים)')==1
+html_part=html_part.replace('(9 עמודים)',f'({len(pages)} עמודים)')
 js=open(appjs,encoding='utf-8').read()
 js=js.replace('/*PDFB64*/',base64.b64encode(open(pdfp,'rb').read()).decode(),1).replace('/*PAGES*/',json.dumps(pages),1)
 js=js.replace('/*FIELDS*/',open(fields).read().strip(),1).replace('/*FILENAME*/',json.dumps(c['filename'],ensure_ascii=False),1)
